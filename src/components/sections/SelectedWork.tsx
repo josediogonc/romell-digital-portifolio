@@ -102,7 +102,13 @@ function GripGallery() {
     <div aria-label="Behind-the-scenes gallery" className={styles.gripGallery} role="group">
       {gripGalleryRows.map((row, index) => (
         <div
-          className={`${styles.gripGalleryRow} ${row.length === 3 ? styles.gripGalleryRowThree : row.length === 2 ? styles.gripGalleryRowTwo : ""}`}
+          className={[
+            styles.gripGalleryRow,
+            row.length === 3 ? styles.gripGalleryRowThree : row.length === 2 ? styles.gripGalleryRowTwo : "",
+            row.length === 2 && row.some((media) => media.kind === "video" && media.orientation === "portrait")
+              ? styles.gripGalleryRowMixed
+              : "",
+          ].join(" ")}
           key={index}
         >
           {row.map((media) => (
@@ -164,7 +170,7 @@ function SurfGallery() {
 
 export function SelectedWork() {
   return (
-    <section id="work" aria-label="Work" className={styles.section}>
+    <section id="work" aria-label="Work" className={`${styles.section} ${styles.workSection}`}>
       <Container>
         {workCategories.filter((category) => !category.hidden).map((category) => (
           <section

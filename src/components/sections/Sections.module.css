@@ -1,4 +1,5 @@
 .section { padding-top: var(--section-space); }
+.workSection { padding-top: clamp(1.5rem, 3vw, 3rem); }
 .content { border-top: 1px solid var(--color-border); padding-top: clamp(1.75rem, 3.5vw, 3rem); }
 .workCategory { border-top: 1px solid var(--color-border); padding-top: clamp(1.75rem, 3.5vw, 3rem); }
 .workCategory + .workCategory { margin-top: var(--section-space); }
@@ -84,6 +85,12 @@
   .contactAction, .contactPending { padding-block: 1.5rem; }
   .contactSocialAction { padding-block: 1rem; }
 }
+@media (max-width: 767px) {
+  .workSection { padding-top: 1.25rem; }
+  .workCategory[id="camera"] > div { gap: 1rem; }
+  .workCategory[id="camera"] > div > p { font-size: 0.875rem; line-height: 1.6; }
+  .workCategory[id="camera"] .workGrid { margin-top: 2rem; }
+}
 @media (min-width: 600px) {
   .campaignVideoGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
@@ -91,9 +98,9 @@
   .workGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .workGrid.videoProductionGrid { grid-template-columns: minmax(0, 1fr); }
   .videoProductionGrid .projectItem:last-child { width: 100%; max-width: 25rem; justify-self: end; }
-  .workGridFeatured .projectItem:first-child { grid-column: 1 / -1; }
-  .workGridFeatured .projectCampaign { grid-column: 1 / -1; }
+  .workGridFeatured .projectItem { grid-column: 1 / -1; }
   .gripGalleryRowTwo { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gripGalleryRowMixed { grid-template-columns: minmax(0, 4fr) minmax(0, 3fr); }
   .gripGalleryRowThree { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .surfGalleryPair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .photoGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }

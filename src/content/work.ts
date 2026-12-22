@@ -40,11 +40,27 @@ type SurfPhoto = { src: string; alt: string; width: number; height: number };
 
 export const cameraProjects: readonly VideoWorkProject[] = [
   {
+    title: "Azuna",
+    role: "Camera Operator",
+    production: "Raindrop Agency",
+    videos: [
+      { label: "Azuna", youtubeId: "UBveZawxKcw", orientation: "landscape" },
+    ],
+  },
+  {
     title: "Battle Bars",
     role: "Camera Operator",
     production: "Raindrop Agency",
     videos: [
       { label: "Battle Bars", youtubeId: "G8nUXY54G3s", orientation: "landscape" },
+    ],
+  },
+  {
+    title: "Revived Smiles",
+    role: "Camera Operator",
+    production: "Raindrop Agency",
+    videos: [
+      { label: "Revived Smiles", youtubeId: "PRfyfUQez_o", orientation: "landscape" },
     ],
   },
   {
@@ -106,6 +122,21 @@ export const gripGalleryRows: readonly (readonly GripGalleryMedia[])[] = [
       alt: "Camera monitor and lighting on a dark studio set",
       width: 3450,
       height: 4600,
+    },
+  ],
+  [
+    {
+      kind: "image",
+      src: "/images/grip/grip-bts-1.jpg",
+      alt: "Camera operator filming a performer on a furnished studio set beneath a boom microphone",
+      width: 4284,
+      height: 5712,
+    },
+    {
+      kind: "video",
+      src: "/images/grip/grip-bts-clip-1-web.mp4",
+      label: "Behind-the-scenes vertical production clip",
+      orientation: "portrait",
     },
   ],
   [
@@ -256,7 +287,7 @@ export const workCategories: readonly WorkCategory[] = [
   {
     id: "grip-electric",
     number: "03",
-    title: "Grip & Electric",
+    title: "Grip & Electric / BTS",
     introduction:
       "Grip and G&E have been a major part of my commercial production experience, supporting studio and location shoots across a wide range of projects.",
     kind: "bts-gallery",

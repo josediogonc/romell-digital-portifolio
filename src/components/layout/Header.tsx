@@ -13,11 +13,11 @@ export function Header() {
           ROMELL<span aria-hidden="true">®</span>
         </Link>
         <nav aria-label="Main navigation" className={styles.navigation}>
-          {siteConfig.navigation.map(({ href, label }) => (
-            <Link href={href} key={href}>
-              {label}
+          {siteConfig.navigation.map(({ href, label, menuLabel }) => (
+            <a href={href} key={href}>
+              {menuLabel ?? label}
               {href === "/#contact" ? <Arrow diagonal /> : null}
-            </Link>
+            </a>
           ))}
         </nav>
         <MobileMenu items={siteConfig.navigation} />

@@ -1,6 +1,7 @@
 export type SiteNavigationItem = {
   href: string;
   label: string;
+  menuLabel?: string;
 };
 
 export type SiteSocialLink = {
@@ -38,9 +39,9 @@ export const siteConfig: SiteConfig = {
     value: "+13233284987",
   },
   navigation: [
-    { href: "/#camera", label: "Camera" },
+    { href: "/#camera", label: "Camera", menuLabel: "Cam-Op" },
     { href: "/#video-production", label: "Video Production" },
-    { href: "/#grip-electric", label: "G&E" },
+    { href: "/#grip-electric", label: "G&E", menuLabel: "G&E/BTS" },
     { href: "/#surf-photography", label: "Surf" },
     { href: "/#about", label: "About" },
     { href: "/#contact", label: "Contact" },

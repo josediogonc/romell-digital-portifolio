@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { useRef, useState } from "react";
 import type { SiteNavigationItem } from "@/content/site";
 import styles from "./Header.module.css";
@@ -33,10 +32,10 @@ export function MobileMenu({ items }: { items: readonly SiteNavigationItem[] }) 
           }
         }}
       >
-        {items.map(({ href, label }) => (
-          <Link href={href} key={href} onClick={() => setOpen(false)}>
-            {label}
-          </Link>
+        {items.map(({ href, label, menuLabel }) => (
+          <a href={href} key={href} onClick={() => setOpen(false)}>
+            {menuLabel ?? label}
+          </a>
         ))}
       </nav>
     </>
