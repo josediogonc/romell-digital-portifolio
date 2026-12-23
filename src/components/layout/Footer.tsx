@@ -22,12 +22,12 @@ export function Footer() {
         <div className={styles.primary}>
           <div className={styles.identity}>
             <Link className={styles.brand} href="/">{siteConfig.name}</Link>
-            <p className={styles.role}>Camera Operator · G&amp;E · Video Production</p>
-            <p className={styles.location}>SAN DIEGO, CA</p>
+            <p className={styles.role}>Camera Operator · Video Production · G&amp;E</p>
+            <p className={styles.location}>San Diego / LA - CA</p>
           </div>
           <nav aria-label="Footer navigation" className={styles.navigation}>
             {siteConfig.navigation.map((item) => (
-              <Link href={item.href} key={item.href}>{item.label}</Link>
+              <Link href={item.href} key={item.href}>{item.menuLabel ?? item.label}</Link>
             ))}
           </nav>
           {socialLinks.length ? (
